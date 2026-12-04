@@ -7,7 +7,7 @@ Três agentes procuram clientes para ela:
 | agente | papel | quando roda (America/Maceio) |
 |---|---|---|
 | **Caio** | prospecção: comércio e gastronomia (lojas, cafés, restaurantes, docerias, salões, pequenas marcas próprias) | segunda a sexta, 9h35 |
-| **Nina** | prospecção: serviços e negócios digitais (clínicas, consultórios, estúdios, academias, escritórios, startups, e-commerces) | segunda a sexta, 15h35 |
+| **Nina** | prospecção: serviços e negócios digitais (clínicas, consultórios, estúdios, academias, escritórios, startups, e-commerces) | segunda a sexta, 17h50 |
 | **Duda** | radar: lê comentários do @arco.branding e procura pedidos públicos de identidade visual | todos os dias, 9h40 e 18h40 |
 
 Os três **só pesquisam e preparam a abordagem**. Quem decide e envia a mensagem é o GB.
