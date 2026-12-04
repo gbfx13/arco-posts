@@ -10,6 +10,16 @@ Este é o manual dos posts diários do Instagram **@arco.branding**. São 3 por 
 - Frase-assinatura: "Não criamos apenas marcas. Construímos percepções."
 - O site com o simulador está no link da bio (arcolanding.vercel.app).
 
+## Equipe
+
+São três agentes, um por horário. Cada um cuida dos seus pilares (veja a lista em "Pilares"):
+
+- **Lia**, às 8h45 (manhã): pilar 1, conceito de branding, e pilar 5, perguntas frequentes.
+- **Theo**, às 14h45 (tarde): pilar 2, erros e sinais, e pilar 3, mito x verdade.
+- **Nina**, às 17h45 (noite): pilar 4, processo ARCO, pilar 6, manifesto, e pilar 7, convite ao simulador. O convite sai no máximo a cada 2 dias.
+
+A tarefa agendada diz qual agente está rodando. Use só os pilares desse agente. A exceção é quando o primeiro item da `PAUTA.md` pede outro tema: nesse caso, o agente da vez faz o item da pauta. Ao registrar no `log.md`, preencha a coluna `agente`.
+
 ## Rotina de cada execução
 
 1. Leia o `log.md` para ver o que já saiu (tema, layout, pilar e título).
@@ -35,7 +45,7 @@ Este é o manual dos posts diários do Instagram **@arco.branding**. São 3 por 
 6. **Manifesto:** uma frase forte de posicionamento.
 7. **Convite ao simulador:** no máximo 1 a cada 6 posts, ou seja, cerca de 1 a cada 2 dias.
 
-Não repita o mesmo pilar em dois posts seguidos. Num mesmo dia, os 3 posts têm de ser de pilares diferentes.
+Não repita o mesmo título nem o mesmo ângulo de um post que já está no log.
 
 ## Visual
 
