@@ -1,6 +1,6 @@
 # Agente de conteúdo da ARCO — manual
 
-Este é o manual do post diário do Instagram **@arco.estrategia**. A tarefa agendada lê este arquivo a cada execução. Para mudar o comportamento do agente, edite este arquivo ou a `PAUTA.md`.
+Este é o manual dos posts diários do Instagram **@arco.estrategia**. São 3 por dia, às 8h45, 14h45 e 17h45, e cada execução publica um post. A tarefa agendada lê este arquivo a cada execução. Para mudar o comportamento do agente, edite este arquivo ou a `PAUTA.md`.
 
 ## O que é a ARCO
 
@@ -14,12 +14,12 @@ Este é o manual do post diário do Instagram **@arco.estrategia**. A tarefa age
 
 1. Leia o `log.md` para ver o que já saiu (tema, layout, pilar e título).
 2. Se a `PAUTA.md` tiver um item na fila, use o primeiro. Se não tiver, crie uma ideia nova seguindo os pilares abaixo, sem repetir título nem ângulo do log.
-3. Escreva o spec em `daily/AAAA-MM-DD.json`, no formato da seção "Spec".
-4. Renderize com `python3 kit/render.py daily/AAAA-MM-DD.json daily/AAAA-MM-DD.jpg`. O comando precisa terminar com código 0.
+3. Escreva o spec em `daily/AAAA-MM-DD-HHMM.json`, no formato da seção "Spec". Use a data e a hora da execução no fuso America/Maceio, por exemplo `daily/2026-12-05-0845.json`.
+4. Renderize com `python3 kit/render.py daily/AAAA-MM-DD-HHMM.json daily/AAAA-MM-DD-HHMM.jpg`. O comando precisa terminar com código 0.
 5. **Confira a imagem** abrindo o JPEG e olhando. Não pode ter texto cortado, sobreposto ou com acento quebrado, e o título precisa caber. Se tiver algum problema, encurte os textos e renderize de novo.
 6. Faça commit e push do JSON e do JPEG no `main`.
 7. Publique com o conector Windsor.ai for Social Media: `execute_action`, connector `instagram`, account `17841418458694726`, action `create_image_post`, com:
-   - `image_url`: `https://raw.githubusercontent.com/gbfx13/arco-posts/main/daily/AAAA-MM-DD.jpg`
+   - `image_url`: `https://raw.githubusercontent.com/gbfx13/arco-posts/main/daily/AAAA-MM-DD-HHMM.jpg`
    - `caption`: a legenda
    - `alt_text`: uma descrição curta da imagem
 8. Acrescente uma linha ao `log.md` com o media_id e faça commit e push.
@@ -33,9 +33,9 @@ Este é o manual do post diário do Instagram **@arco.estrategia**. A tarefa age
 4. **Processo ARCO:** etapas, o que se entrega em cada uma, como funciona um projeto.
 5. **Perguntas frequentes:** dúvidas de quem vai contratar branding.
 6. **Manifesto:** uma frase forte de posicionamento.
-7. **Convite ao simulador:** no máximo 1 a cada 5 posts.
+7. **Convite ao simulador:** no máximo 1 a cada 6 posts, ou seja, cerca de 1 a cada 2 dias.
 
-Não repita o mesmo pilar dois dias seguidos.
+Não repita o mesmo pilar em dois posts seguidos. Num mesmo dia, os 3 posts têm de ser de pilares diferentes.
 
 ## Visual
 
