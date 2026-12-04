@@ -1,0 +1,26 @@
+{
+ "theme": "dark",
+ "layout": "cards",
+ "pill": "Identidade visual",
+ "h1": "O que forma uma",
+ "acc": "identidade visual.",
+ "sub": "Logo é só uma parte. A marca é o sistema inteiro.",
+ "items": [
+  {
+   "t": "Logo e símbolo",
+   "d": "A assinatura da marca."
+  },
+  {
+   "t": "Cores",
+   "d": "A paleta que o cliente reconhece de longe."
+  },
+  {
+   "t": "Tipografia",
+   "d": "A voz da marca em letras."
+  },
+  {
+   "t": "Grafismos",
+   "d": "Os elementos que deixam tudo com a sua cara."
+  }
+ ]
+}

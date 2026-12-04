@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>ARCO post</title>
+<style>
+@font-face{font-family:IDs;src:url(fonts/InterDisplay-SemiBold.otf)}
+@font-face{font-family:'Inter Tight';src:url(fonts/InterDisplay-Medium.otf);font-weight:500}
+@font-face{font-family:Inter;src:url(fonts/Inter-Regular.otf);font-weight:400}
+@font-face{font-family:Inter;src:url(fonts/Inter-Medium.otf);font-weight:500}
+@font-face{font-family:Inter;src:url(fonts/Inter-SemiBold.otf);font-weight:600}
+@font-face{font-family:Ser;src:url(fonts/Lora-Italic-Variable.ttf);font-style:italic;font-weight:400 700}
+*{box-sizing:border-box}
+body{margin:0;background:#7d838b}
+/* canvas: 1152x1440 rendered at 0.9375 => 1080x1350 (4:5). Content column is 1080 wide, centered. */
+#post{width:1152px;height:1440px;position:relative;overflow:hidden;font-family:Inter;--k:1;--b:1}
+.light{background:radial-gradient(120% 85% at 50% 22%,#F8F9FB 0%,#F1F3F6 55%,#E6E9EE 100%);color:#02213E}
+.dark{background:radial-gradient(95% 60% at 50% 12%,#0E3C69 0%,#03284A 45%,#02213E 70%,#011a31 100%);color:#F3F5F8}
+#post::after{content:'';position:absolute;inset:0;background:url(assets/grain0.png);background-size:720px 405px;mix-blend-mode:overlay;opacity:.5;pointer-events:none;z-index:60}
+.dark#post::after{opacity:.38}
+#deco{position:absolute;inset:0;z-index:1}
+.wrap{position:absolute;top:0;bottom:0;left:36px;width:1080px;padding:72px 72px 68px;display:flex;flex-direction:column;z-index:10}
+.top,.foot{display:flex;justify-content:space-between;align-items:center;font:500 20px/1 Inter;letter-spacing:.07em;text-transform:uppercase}
+.foot{font-size:18px;margin-top:auto;padding-top:28px}
+.light .top span,.light .foot span{color:rgba(2,33,62,.82)}
+.dark .top span,.dark .foot span{color:rgba(243,245,248,.78)}
+.top img{height:30px;display:block}
+.hd{text-align:center;margin-top:calc(56px * var(--k))}
+.pill{display:inline-flex;align-items:center;height:62px;padding:0 46px;border-radius:31px;font:600 24px/1 Inter;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:linear-gradient(90deg,#4A86F7 0%,#2457D6 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 0 0 1.5px rgba(255,255,255,.14),0 10px 26px rgba(36,87,214,.28)}
+h1{font-family:IDs;font-weight:600;font-size:calc(86px * var(--k));line-height:.98;letter-spacing:-.038em;text-transform:uppercase;margin:calc(30px * var(--k)) 0 0}
+.acc{display:block;font-family:Ser;font-style:italic;font-weight:600;font-size:calc(150px * var(--k));line-height:.92;letter-spacing:-.025em;color:#2F6FE8;text-transform:none;margin-top:-14px}
+.acc>span{display:inline-block;white-space:nowrap}
+.dark .acc{color:#7FA9FF}
+.sub{font:400 calc(31px * var(--k))/1.36 Inter;margin:calc(28px * var(--k)) auto 0;max-width:860px;text-wrap:balance}
+.light .sub{color:rgba(2,33,62,.78)} .dark .sub{color:rgba(243,245,248,.8)}
+.body{flex:1;display:flex;flex-direction:column;justify-content:center;margin-top:calc(40px * var(--k));min-height:0}
+/* list */
+.list .it{display:grid;grid-template-columns:calc(140px * var(--b)) 1fr;align-items:start;padding:calc(26px * var(--b)) 0;border-top:1.5px solid currentColor;border-color:rgba(127,140,160,.28)}
+.list .it:last-child{border-bottom:1.5px solid rgba(127,140,160,.28)}
+.n{font:italic 600 calc(86px * var(--b))/0.8 Ser;color:#2F6FE8;letter-spacing:-.03em;padding-top:6px}
+.dark .n{color:#7FA9FF}
+h3{margin:0 0 10px;font:600 calc(36px * var(--b))/1.12 IDs;letter-spacing:-.025em;text-transform:uppercase}
+.it p,.cd p,.cmp li{margin:0;font:400 calc(25px * var(--b))/1.42 Inter}
+.light .it p,.light .cd p{color:rgba(2,33,62,.72)} .dark .it p,.dark .cd p{color:rgba(243,245,248,.78)}
+/* cards */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.cd{border-radius:26px;padding:calc(32px * var(--b)) 32px calc(34px * var(--b))}
+.light .cd{background:#fff;box-shadow:0 24px 50px rgba(2,33,62,.10),0 0 0 1px rgba(2,33,62,.05)}
+.dark .cd{background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.12)}
+.cd .n{font-size:calc(70px * var(--b));margin-bottom:18px;display:block}
+/* compare */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.cmp .col{border-radius:26px;padding:calc(34px * var(--b)) 32px calc(36px * var(--b))}
+.cmp .col b{display:inline-block;font:600 calc(17px * var(--b))/1 Inter;letter-spacing:.12em;text-transform:uppercase;padding:11px 16px;border-radius:16px;margin-bottom:22px}
+.cmp ul{list-style:none;margin:0;padding:0}
+.cmp li{padding:calc(14px * var(--b)) 0 calc(14px * var(--b)) calc(34px * var(--b));position:relative;border-top:1px solid rgba(127,140,160,.22)}
+.cmp li:first-child{border-top:0}
+.cmp .l li:before{content:'×';position:absolute;left:2px;top:calc(12px * var(--b));font:600 calc(26px * var(--b))/1 Inter;opacity:.55}
+.cmp .r li:before{content:'✓';position:absolute;left:0;top:calc(13px * var(--b));font:600 24px/1 Inter;color:#2F6FE8}
+.dark .cmp .r li:before{color:#7FA9FF}
+.light .cmp .l{background:rgba(2,33,62,.04);color:rgba(2,33,62,.62);box-shadow:inset 0 0 0 1.5px rgba(2,33,62,.08)}
+.light .cmp .l b{background:rgba(2,33,62,.08);color:rgba(2,33,62,.7)}
+.light .cmp .r{background:#fff;color:#02213E;box-shadow:0 24px 50px rgba(2,33,62,.12),0 0 0 1.5px rgba(47,111,232,.35)}
+.light .cmp .r b{background:#2F6FE8;color:#fff}
+.dark .cmp .l{background:rgba(255,255,255,.04);color:rgba(243,245,248,.6);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.1)}
+.dark .cmp .l b{background:rgba(255,255,255,.1);color:rgba(243,245,248,.75)}
+.dark .cmp .r{background:rgba(127,169,255,.1);color:#F3F5F8;box-shadow:inset 0 0 0 1.5px rgba(127,169,255,.45)}
+.dark .cmp .r b{background:#2F6FE8;color:#fff}
+/* cta / question */
+.cta{border-radius:28px;padding:calc(40px * var(--b)) 44px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.light .cta{background:#fff;box-shadow:0 30px 60px rgba(2,33,62,.12),0 0 0 1px rgba(2,33,62,.05)}
+.dark .cta{background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.14)}
+.cta p{margin:0;font:500 calc(30px * var(--b))/1.35 Inter}
+.cta .btn{flex:none;background:linear-gradient(100deg,#3D7BF0,#1D4FD0);color:#fff;border-radius:18px;padding:22px 26px;font:600 calc(20px * var(--b))/1.3 Inter;letter-spacing:.05em;text-transform:uppercase;text-align:center;box-shadow:0 10px 24px rgba(29,79,208,.3)}
+.chips{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:34px}
+.chip{padding:16px 24px;border-radius:40px;font:500 calc(24px * var(--b))/1 Inter}
+.light .chip{background:#fff;box-shadow:0 0 0 1.5px rgba(2,33,62,.12)} .dark .chip{background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.16)}
+/* statement */
+.statement .hd{margin-top:calc(150px * var(--k))}
+.logo-c{display:block;margin:0 auto;width:500px}
+</style>
+</head>
+<body>
+<div id="post"><svg id="deco" width="1152" height="1440" viewBox="-36 0 1152 1440"></svg><div class="wrap" id="wrap"></div></div>
+<script>
+const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const rich=s=>esc(s).replace(/\n/g,'<br>');
+async function main(){
+ const q=new URLSearchParams(location.search);
+ const spec=await (await fetch(q.get('spec')||'examples/list.json',{cache:'no-store'})).json();
+ const P=document.getElementById('post'), W=document.getElementById('wrap'), D=document.getElementById('deco');
+ const theme=spec.theme==='dark'?'dark':'light';
+ P.className=theme+' '+(spec.layout||'list');
+ const top=theme==='light'
+   ? `<div class="top"><img src="assets/logo_full.png" alt="ARCO"><span>${esc(spec.label||spec.pill)}</span></div>`
+   : `<div class="top"><span>ARCO · Estúdio de branding</span><span>${esc(spec.label||spec.pill)}</span></div>`;
+ const hd=`<div class="hd"><div class="pill">${esc(spec.pill)}</div><h1>${rich(spec.h1)}<span class="acc"><span>${rich(spec.acc)}</span></span></h1>${spec.sub?`<div class="sub">${rich(spec.sub)}</div>`:''}</div>`;
+ let body='';
+ const items=spec.items||[];
+ const L=spec.layout||'list';
+ if(L==='list') body=`<div class="list">${items.map((it,i)=>`<div class="it"><div class="n">${String(i+1).padStart(2,'0')}</div><div><h3>${esc(it.t)}</h3>${it.d?`<p>${esc(it.d)}</p>`:''}</div></div>`).join('')}</div>`;
+ else if(L==='cards') body=`<div class="cards">${items.map((it,i)=>`<div class="cd"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${esc(it.t)}</h3>${it.d?`<p>${esc(it.d)}</p>`:''}</div>`).join('')}</div>`;
+ else if(L==='compare'){const c=spec.compare||{};body=`<div class="cmp"><div class="col l"><b>${esc(c.left)}</b><ul>${(c.leftItems||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="col r"><b>${esc(c.right)}</b><ul>${(c.rightItems||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`;}
+ else if(L==='question') body=`${items.length?`<div class="chips">${items.map(it=>`<span class="chip">${esc(it.t)}</span>`).join('')}</div>`:''}<div class="cta"><p>${rich(spec.cta||'Descubra quanto custa a sua marca em 5 perguntas.')}</p><span class="btn">Simule no<br>link da bio ↗</span></div>`;
+ else if(L==='statement') body=theme==='light'?`<img class="logo-c" src="assets/logo_full.png" alt="ARCO">`:'';
+ const foot=`<div class="foot"><span>Branding // Identidade // Posicionamento</span><span>${esc(spec.footRight||'@arco.estrategia')}</span></div>`;
+ W.innerHTML=top+hd+`<div class="body">${body}</div>`+foot;
+ // decoration
+ if(L==='statement'&&theme==='dark') D.innerHTML=`<defs><radialGradient id="g" cx="540" cy="1180" r="520" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3D7BF0" stop-opacity=".32"/><stop offset="1" stop-color="#3D7BF0" stop-opacity="0"/></radialGradient><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#7FA9FF" stop-opacity="0"/><stop offset=".5" stop-color="#BFD3FF"/><stop offset="1" stop-color="#7FA9FF" stop-opacity="0"/></linearGradient><filter id="b"><feGaussianBlur stdDeviation="10"/></filter></defs><rect x="-36" width="1152" height="1440" fill="url(#g)"/><path d="M150 1300 Q540 900 930 1300" fill="none" stroke="#7FA9FF" stroke-width="16" filter="url(#b)" opacity=".7"/><path d="M150 1300 Q540 900 930 1300" fill="none" stroke="url(#a)" stroke-width="5" stroke-linecap="round"/>`;
+ if(L==='statement'&&theme==='light') D.innerHTML=`<g fill="none" stroke="#02213E" stroke-opacity=".07" stroke-width="2"><path d="M-60 1440 A600 600 0 0 1 1140 1440"/><path d="M60 1440 A480 480 0 0 1 1020 1440"/></g>`;
+ await document.fonts.ready;
+ await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));
+ // fit accent width
+ document.querySelectorAll('.acc').forEach(a=>{const sp=a.firstElementChild;let fs=parseFloat(getComputedStyle(a).fontSize);while(sp.getBoundingClientRect().width>900&&fs>60){fs-=2;a.style.fontSize=fs+'px';}});
+ // fit vertical: shrink scale until nothing overflows
+ const body_=W.querySelector('.body');
+ let k=1, guard=0;
+ const over=()=>W.scrollHeight>W.clientHeight+1 || body_.scrollHeight>body_.clientHeight+1;
+ while(over()&&k>0.7&&guard<40){k-=0.02;P.style.setProperty('--k',k.toFixed(2));guard++;}
+ // grow body content to use the free space (max 1.4x)
+ let b=1; const inner=body_.firstElementChild;
+ if(inner){guard=0;while(!over()&&b<1.4&&inner.getBoundingClientRect().height<body_.clientHeight*0.82&&guard<40){b+=0.02;P.style.setProperty('--b',b.toFixed(2));guard++;}
+  while(over()&&b>0.7){b-=0.02;P.style.setProperty('--b',b.toFixed(2));}}
+ window.FIT={k:+k.toFixed(2),b:+b.toFixed(2),overflow:over()};
+ window.READY=true;
+}
+main().catch(e=>{window.ERR=String(e);window.READY=true});
+</script>
+</body>
+</html>

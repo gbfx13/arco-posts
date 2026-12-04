@@ -1,0 +1,20 @@
+{
+ "theme": "dark",
+ "layout": "question",
+ "pill": "Simulador",
+ "h1": "Quanto custa\na sua",
+ "acc": "marca?",
+ "sub": "Responda 5 perguntas e veja o valor do seu projeto.",
+ "items": [
+  {
+   "t": "Estou começando"
+  },
+  {
+   "t": "Quero reposicionar"
+  },
+  {
+   "t": "Minha marca não me representa"
+  }
+ ],
+ "cta": "Descubra em poucos cliques quanto fica o seu projeto completo."
+}

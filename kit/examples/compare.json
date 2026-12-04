@@ -1,0 +1,21 @@
+{
+ "theme": "light",
+ "layout": "compare",
+ "pill": "Mito ou verdade",
+ "h1": "Branding é só",
+ "acc": "um logo bonito?",
+ "compare": {
+  "left": "Mito",
+  "leftItems": [
+   "Logo resolve tudo",
+   "Qualquer cor serve",
+   "Marca é coisa de empresa grande"
+  ],
+  "right": "Verdade",
+  "rightItems": [
+   "Logo é uma parte do sistema",
+   "Cor gera reconhecimento",
+   "Marca forte ajuda o pequeno a vender mais"
+  ]
+ }
+}

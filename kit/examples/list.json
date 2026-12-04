@@ -1,0 +1,22 @@
+{
+ "theme": "light",
+ "layout": "list",
+ "pill": "Branding",
+ "label": "Erros comuns",
+ "h1": "3 erros que deixam\nsua marca",
+ "acc": "sem cara de marca.",
+ "items": [
+  {
+   "t": "Mudar as cores toda hora",
+   "d": "O cliente não consegue associar nada a você."
+  },
+  {
+   "t": "Usar fontes da moda",
+   "d": "O que é tendência hoje parece velho amanhã."
+  },
+  {
+   "t": "Copiar o concorrente",
+   "d": "Quem parece igual compete só no preço."
+  }
+ ]
+}
