@@ -1,6 +1,6 @@
 # ARCO · posts
 
-Imagens publicadas no Instagram @arco.estrategia.
+Imagens publicadas no Instagram @arco.branding.
 
 - `kit/`: template, fontes e script do post diário (`kit/AGENTE.md` explica tudo)
 - `PAUTA.md`: temas que você quer ver publicados

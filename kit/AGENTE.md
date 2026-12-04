@@ -1,6 +1,6 @@
 # Agente de conteúdo da ARCO — manual
 
-Este é o manual dos posts diários do Instagram **@arco.estrategia**. São 3 por dia, às 8h45, 14h45 e 17h45, e cada execução publica um post. A tarefa agendada lê este arquivo a cada execução. Para mudar o comportamento do agente, edite este arquivo ou a `PAUTA.md`.
+Este é o manual dos posts diários do Instagram **@arco.branding**. São 3 por dia, às 8h45, 14h45 e 17h45, e cada execução publica um post. A tarefa agendada lê este arquivo a cada execução. Para mudar o comportamento do agente, edite este arquivo ou a `PAUTA.md`.
 
 ## O que é a ARCO
 
@@ -85,7 +85,7 @@ Há exemplos de cada layout em `kit/examples/`.
 - Citar o Real Baixa ou qualquer cliente real sem pedido do GB na `PAUTA.md`.
 - Mostrar o preço da ARCO ou prometer prazos.
 - Apresentar estudo conceitual como cliente real. Se usar antes e depois, escreva "estudo de marca · projeto conceitual".
-- Inventar @ ou contatos. O único @ é @arco.estrategia.
+- Inventar @ ou contatos. O único @ é @arco.branding.
 - Apagar posts, responder comentários ou DMs, publicar stories ou publicar mais de um post por execução.
 - Publicar se a renderização falhar ou se a imagem tiver defeito visual. Nesses casos, não publique e explique o motivo no resumo.
 - Se a publicação der erro, tente de novo uma vez só. Se falhar de novo, registre no log como `FALHOU` e explique no resumo.
