@@ -21,9 +21,9 @@ O resultado vai para o painel "Central de agentes", um artefato privado do GB, n
 - preencha formulários ou crie contas.
 
 **Dados**:
-- Só entra informação pública de empresa: nome do negócio, cidade/UF, segmento, site, @ comercial, página de contato.
+- Só entra informação pública de empresa: nome do negócio, cidade/UF, segmento, site, @ comercial, página de contato, e telefone ou WhatsApp que a própria empresa publica no site, no perfil do Google ou no Instagram.
 - Nunca entra:
-  - CPF, endereço de casa, telefone pessoal, telefone de qualquer tipo no campo contato;
+  - CPF, endereço de casa, telefone pessoal (só vale o número comercial que a empresa publica);
   - nomes de sócios ou de familiares;
   - qualquer dado de pessoa física que não seja o @ público de quem comentou no @arco.branding.
 - Não entram empresas de pessoas que parecem menores de idade, nem temas sensíveis (partidos e candidatos, religião, saúde mental, armas, apostas, conteúdo adulto).
@@ -86,7 +86,7 @@ Não faça commit de nada neste repositório durante a rodada.
     "onde": "Cidade/UF · segmento",
     "sinal": "Por que é uma oportunidade agora, em 1 ou 2 frases, só com o que você viu.",
     "link": "https://… a página que prova o sinal",
-    "contato": "@perfil_comercial ou https://site/contato (opcional, nunca telefone)",
+    "contato": "@perfil_comercial · https://site · (82) 99999-9999 (WhatsApp no Google)",
     "mensagem": "A mensagem pronta para o GB revisar e enviar."
   }
 ]
@@ -113,6 +113,12 @@ O script preenche `id`, `agente`, `encontrado_em` e `responsavel`.
 - empresas que já têm identidade profissional;
 - órgãos públicos e políticos;
 - negócios que você não conseguiu confirmar que existem.
+
+**Contatos (Google e Instagram)**: para cada empresa, antes de escrever a mensagem, procure os canais públicos dela.
+- **Instagram:** busque "nome da empresa + cidade + instagram" e confirme que o @ é o perfil comercial da empresa, e não de uma pessoa.
+- **Google:** busque o site e o perfil da empresa no Google (Maps/Perfil da Empresa) e anote o telefone ou WhatsApp que a empresa publica.
+- Junte o que achar no campo `contato`, separado por " · ", até 160 caracteres. Escreva telefones no formato (DD) 99999-9999.
+- Prefira empresas com pelo menos um canal encontrado. Se não achar nenhum, deixe vazio e diga no `sinal` que o contato não foi encontrado.
 
 **Na mensagem**: comece pelo nome do negócio ("Oi, pessoal da …"), cite a observação (a inauguração, a nova unidade, o site), diga o que a ARCO faz e faça o convite. O `tipo` é sempre `Empresa`.
 
