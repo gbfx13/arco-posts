@@ -45,23 +45,23 @@ O resultado vai para o painel "Central de agentes", um artefato privado do GB, n
 
 ## A rodada, passo a passo
 
-1. **Clone o repositório** gbfx13/arco-posts. Você vai usar este manual e o `kit/oport.py`.
+1. **Clone o repositório** gbfx13/arco-posts. Você vai usar este manual e o `kit/oport.py`. Crie a pasta de trabalho `~/rodada/` (fora do clone e fora de `/tmp`: o `upload_asset` não envia arquivos de `/tmp`).
 2. **Leia o arquivo atual do painel**:
    - `db_get` em `datasets/<seu id>` (caio ou duda). Guarde o `version` e o `source.url`, no formato `/_blob/<asset id>`.
    - `read_asset` com o asset id.
-   - Salve o texto em `/tmp/antigo.json`.
+   - Salve o texto em `~/rodada/antigo.json`.
    - Se não conseguir ler, siga com o arquivo vazio. O script aceita.
-3. **Pesquise** do jeito descrito na sua seção abaixo. Escreva as oportunidades novas em `/tmp/novas.json`, como uma lista JSON no formato abaixo.
+3. **Pesquise** do jeito descrito na sua seção abaixo. Escreva as oportunidades novas em `~/rodada/novas.json`, como uma lista JSON no formato abaixo.
 4. **Junte as duas listas**:
 
    ```
-   python3 kit/oport.py --agente <Caio|Duda> --antigo /tmp/antigo.json --novas /tmp/novas.json --saida /tmp/<caio|duda>.json
+   python3 kit/oport.py --agente <Caio|Duda> --antigo ~/rodada/antigo.json --novas ~/rodada/novas.json --saida ~/rodada/<caio|duda>.json
    ```
 
    - Se o script reclamar, corrija as oportunidades e rode de novo.
    - Rode mesmo que não tenha achado nada (lista `[]`), para o painel registrar a rodada.
 5. **Envie ao painel**:
-   - `upload_asset` com o slug do painel e o arquivo `/tmp/<caio|duda>.json`, nome `<caio|duda>.json`.
+   - `upload_asset` com o slug do painel e o arquivo `~/rodada/<caio|duda>.json`, nome `<caio|duda>.json`.
    - Depois, `db_write` com uma operação `update` em `datasets/<seu id>`, com o `ifVersion` lido no passo 2 e estes dados:
 
      ```
@@ -76,7 +76,7 @@ O resultado vai para o painel "Central de agentes", um artefato privado do GB, n
 
 Não faça commit de nada neste repositório durante a rodada.
 
-### Formato de cada oportunidade (`/tmp/novas.json`)
+### Formato de cada oportunidade (`~/rodada/novas.json`)
 
 ```json
 [
