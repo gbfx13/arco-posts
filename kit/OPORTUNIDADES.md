@@ -38,7 +38,7 @@ O resultado vai para o painel "Central de agentes", um artefato privado do GB, n
 - Tom direto e gentil, sem jargão, sem pressão e sem diminuir a marca da pessoa.
 - Cite uma observação concreta e verificável.
 - Diga numa frase o que a ARCO faz e termine com um convite leve: uma conversa de 15 minutos, ou o simulador em arcolanding.vercel.app.
-- Assine "GB · ARCO".
+- Apresente-se com "Sou o GB, da ARCO" e assine "GB · ARCO", exatamente assim. O script troca "GB" pelo atendente que vai pegar a oportunidade (Ryan ou Gustavo, divididos por igual) e grava o nome dele no campo `responsavel`.
 - **Nunca** cite preço, valor ou parcelamento: o preço só aparece na conversa com o GB.
 
 **Repetição**: não repita empresa, comentário ou pedido que já está no arquivo do painel.
@@ -92,7 +92,7 @@ Não faça commit de nada neste repositório durante a rodada.
 ]
 ```
 
-O script preenche `id`, `agente` e `encontrado_em`.
+O script preenche `id`, `agente`, `encontrado_em` e `responsavel`.
 
 ## Caio · prospecção
 

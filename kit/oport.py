@@ -15,7 +15,8 @@ Termina com código 1 se alguma oportunidade nova for inválida (nada é escrito
 import argparse, datetime as dt, hashlib, json, os, re, sys, unicodedata
 
 TZ = dt.timezone(dt.timedelta(hours=-3))  # America/Maceio, sem horário de verão
-COLS = ['id', 'agente', 'encontrado_em', 'tipo', 'nome', 'onde', 'sinal', 'link', 'contato', 'mensagem']
+COLS = ['id', 'agente', 'encontrado_em', 'tipo', 'nome', 'onde', 'sinal', 'link', 'contato', 'mensagem', 'responsavel']
+ATENDENTES = ['Ryan', 'Gustavo']  # quem envia a abordagem; o script divide por igual
 TIPOS = {'Caio': {'Empresa'}, 'Duda': {'Comentário', 'Pedido público'}}
 LIMITES = {'nome': 120, 'onde': 120, 'sinal': 400, 'link': 500, 'contato': 160, 'mensagem': 1200}
 CPF = re.compile(r'\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b')
@@ -116,6 +117,17 @@ def main():
     linhas = aceitas + [{c: str(r.get(c) or '') for c in COLS} for r in velhas if recente(r)]
     linhas.sort(key=lambda r: r['encontrado_em'], reverse=True)
     linhas = linhas[:150]
+
+    # atendente: quem ainda não tem recebe quem estiver com menos oportunidades, e a mensagem sai assinada por ele
+    carga = {a: sum(1 for r in linhas if r['responsavel'] == a) for a in ATENDENTES}
+    for r in sorted(linhas, key=lambda r: r['encontrado_em']):
+        if r['responsavel'] in ATENDENTES:
+            continue
+        at = min(ATENDENTES, key=lambda x: (carga[x], ATENDENTES.index(x)))
+        carga[at] += 1
+        r['responsavel'] = at
+        r['mensagem'] = re.sub(r'\bSou o GB\b', f'Sou o {at}', r['mensagem'])
+        r['mensagem'] = re.sub(r'\bGB · ARCO\b', f'{at} · ARCO', r['mensagem'])
 
     n = len(aceitas)
     resumo = 'Nada novo' if n == 0 else ('1 nova' if n == 1 else f'{n} novas')
