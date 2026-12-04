@@ -59,8 +59,11 @@ def main():
         ks = {'id:' + str(r.get('id') or '')} if r.get('id') else set()
         if r.get('tipo') == 'Comentário':
             return ks
-        if r.get('tipo') == 'Empresa' and r.get('nome'):
-            ks.add('nome:' + chave(r.get('nome')))
+        if r.get('tipo') == 'Empresa':
+            # uma mesma matéria pode citar várias empresas: só o nome identifica
+            if r.get('nome'):
+                ks.add('nome:' + chave(r.get('nome')))
+            return ks
         if r.get('link'):
             ks.add('link:' + chave(r.get('link')))
         return ks
