@@ -1,0 +1,24 @@
+{
+ "theme": "light",
+ "layout": "compare",
+ "pill": "Mito ou verdade",
+ "label": "Design de logo",
+ "h1": "Logo bom é o que",
+ "acc": "agrada o dono?",
+ "compare": {
+  "left": "Mito",
+  "leftItems": [
+   "Logo bom é o que o dono acha bonito",
+   "Quanto mais detalhe, melhor",
+   "Seguir a tendência deixa moderno"
+  ],
+  "right": "Verdade",
+  "rightItems": [
+   "Logo bom é o que o cliente reconhece",
+   "Simples funciona do perfil à fachada",
+   "Tendência passa, identidade fica"
+  ]
+ },
+ "caption": "Logo bom é o que agrada o dono? Não exatamente.\n\nO seu gosto importa, mas quem precisa reconhecer, lembrar e escolher a sua marca é o cliente. Um logo funciona quando é simples o bastante para aparecer no perfil, na embalagem e na fachada sem perder a força.\n\nTendência também engana: o que está na moda hoje parece datado amanhã. Identidade boa nasce do seu posicionamento, não do que todo mundo está usando.\n\nAntes de aprovar um logo, pergunte: ele diz quem eu sou para quem eu quero atender?\n\nSalve este post.\n\n#branding #identidadevisual #designdemarca #logo #empreendedorismo",
+ "alt": "Post claro da ARCO com o título \"Logo bom é o que agrada o dono?\" e uma comparação entre três mitos e três verdades sobre design de logo."
+}
