@@ -12,11 +12,12 @@ Este é o manual dos posts diários do Instagram **@arco.branding**. São 3 por 
 
 ## Equipe
 
-São três agentes, um por horário. Cada um cuida dos seus pilares (veja a lista em "Pilares"):
+São dois agentes, um por horário (2 posts por dia). Cada um cuida dos seus pilares (veja a lista em "Pilares"):
 
-- **Lia**, às 8h45 (manhã): pilar 1, conceito de branding, e pilar 5, perguntas frequentes.
-- **Theo**, às 14h45 (tarde): pilar 2, erros e sinais, e pilar 3, mito x verdade.
-- **Nina**, às 17h45 (noite): pilar 4, processo ARCO, pilar 6, manifesto, e pilar 7, convite ao simulador. O convite sai no máximo a cada 2 dias.
+- **Lia**, às 8h45 (manhã): pilar 1, conceito de branding, pilar 4, processo ARCO, pilar 5, perguntas frequentes, e pilar 6, manifesto.
+- **Theo**, às 14h45 (tarde): pilar 2, erros e sinais, pilar 3, mito x verdade, e pilar 7, convite ao simulador. O convite sai no máximo a cada 2 dias.
+
+(A Nina saiu do conteúdo: agora ela procura oportunidades, veja `kit/OPORTUNIDADES.md`.)
 
 A tarefa agendada diz qual agente está rodando. Use só os pilares desse agente. A exceção é quando o primeiro item da `PAUTA.md` pede outro tema: nesse caso, o agente da vez faz o item da pauta. Ao registrar no `log.md`, preencha a coluna `agente`.
 

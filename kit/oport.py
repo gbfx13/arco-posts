@@ -17,7 +17,7 @@ import argparse, datetime as dt, hashlib, json, os, re, sys, unicodedata
 TZ = dt.timezone(dt.timedelta(hours=-3))  # America/Maceio, sem horário de verão
 COLS = ['id', 'agente', 'encontrado_em', 'tipo', 'nome', 'onde', 'sinal', 'link', 'contato', 'mensagem', 'responsavel']
 ATENDENTES = ['Ryan', 'Gustavo']  # quem envia a abordagem; o script divide por igual
-TIPOS = {'Caio': {'Empresa'}, 'Duda': {'Comentário', 'Pedido público'}}
+TIPOS = {'Caio': {'Empresa'}, 'Nina': {'Empresa'}, 'Duda': {'Comentário', 'Pedido público'}}
 LIMITES = {'nome': 120, 'onde': 120, 'sinal': 400, 'link': 500, 'contato': 160, 'mensagem': 1200}
 CPF = re.compile(r'\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b')
 CNPJ = re.compile(r'\b\d{2}\.?\d{3}\.?\d{3}/?\d{4}-?\d{2}\b')

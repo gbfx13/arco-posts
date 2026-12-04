@@ -2,14 +2,15 @@
 
 A ARCO é o estúdio de identidade visual do GB. Ela entrega só arte digital: logo, paleta, tipografia, aplicações e manual de marca.
 
-Dois agentes procuram clientes para ela:
+Três agentes procuram clientes para ela:
 
 | agente | papel | quando roda (America/Maceio) |
 |---|---|---|
-| **Caio** | prospecção: acha empresas no Brasil todo que precisam de marca | segunda a sexta, 9h35 |
+| **Caio** | prospecção: comércio e gastronomia (lojas, cafés, restaurantes, docerias, salões, pequenas marcas próprias) | segunda a sexta, 9h35 |
+| **Nina** | prospecção: serviços e negócios digitais (clínicas, consultórios, estúdios, academias, escritórios, startups, e-commerces) | segunda a sexta, 15h35 |
 | **Duda** | radar: lê comentários do @arco.branding e procura pedidos públicos de identidade visual | todos os dias, 9h40 e 18h40 |
 
-Os dois **só pesquisam e preparam a abordagem**. Quem decide e envia a mensagem é o GB.
+Os três **só pesquisam e preparam a abordagem**. Quem decide e envia a mensagem é o GB.
 
 O resultado vai para o painel "Central de agentes", um artefato privado do GB, na seção Oportunidades. **Nada disso vai para este repositório**: ele é público, e uma lista de empresas "com marca fraca" ou de comentários de pessoas não pode ficar aberta. O slug do painel e o id do dataset vêm no prompt de cada agente.
 
@@ -47,7 +48,7 @@ O resultado vai para o painel "Central de agentes", um artefato privado do GB, n
 
 1. **Clone o repositório** gbfx13/arco-posts. Você vai usar este manual e o `kit/oport.py`. Crie a pasta de trabalho `~/rodada/` (fora do clone e fora de `/tmp`: o `upload_asset` não envia arquivos de `/tmp`).
 2. **Leia o arquivo atual do painel**:
-   - `db_get` em `datasets/<seu id>` (caio ou duda). Guarde o `version` e o `source.url`, no formato `/_blob/<asset id>`.
+   - `db_get` em `datasets/<seu id>` (caio, nina ou duda). Guarde o `version` e o `source.url`, no formato `/_blob/<asset id>`.
    - `read_asset` com o asset id.
    - Salve o texto em `~/rodada/antigo.json`.
    - Se não conseguir ler, siga com o arquivo vazio. O script aceita.
@@ -55,17 +56,17 @@ O resultado vai para o painel "Central de agentes", um artefato privado do GB, n
 4. **Junte as duas listas**:
 
    ```
-   python3 kit/oport.py --agente <Caio|Duda> --antigo ~/rodada/antigo.json --novas ~/rodada/novas.json --saida ~/rodada/<caio|duda>.json
+   python3 kit/oport.py --agente <Caio|Nina|Duda> --antigo ~/rodada/antigo.json --novas ~/rodada/novas.json --saida ~/rodada/<caio|nina|duda>.json
    ```
 
    - Se o script reclamar, corrija as oportunidades e rode de novo.
    - Rode mesmo que não tenha achado nada (lista `[]`), para o painel registrar a rodada.
 5. **Envie ao painel**:
-   - `upload_asset` com o slug do painel e o arquivo `~/rodada/<caio|duda>.json`, nome `<caio|duda>.json`.
+   - `upload_asset` com o slug do painel e o arquivo `~/rodada/<caio|nina|duda>.json`, nome `<caio|nina|duda>.json`.
    - Depois, `db_write` com uma operação `update` em `datasets/<seu id>`, com o `ifVersion` lido no passo 2 e estes dados:
 
      ```
-     {"source": {"url": "<url que o upload devolveu>"}, "updated": {"at": "<agora em ISO, UTC>", "by": "<Caio|Duda> (agente)"}}
+     {"source": {"url": "<url que o upload devolveu>"}, "updated": {"at": "<agora em ISO, UTC>", "by": "<Caio|Nina|Duda> (agente)"}}
      ```
 
    - Se o `db_write` for recusado por versão, leia de novo e repita uma vez.
@@ -94,7 +95,9 @@ Não faça commit de nada neste repositório durante a rodada.
 
 O script preenche `id`, `agente`, `encontrado_em` e `responsavel`.
 
-## Caio · prospecção
+## Caio e Nina · prospecção
+
+Os dois seguem esta seção, cada um no seu nicho (tabela do topo), para não procurarem as mesmas empresas. Antes de começar, leia também o arquivo do outro no painel (`datasets/caio` ou `datasets/nina`) e não repita empresa que já esteja lá.
 
 **Meta**: 5 empresas novas por rodada (no máximo 8). Prefira 3 boas a 8 fracas.
 
