@@ -14,3 +14,4 @@
 | 2026-12-03 | — | light | cards | processo | Da ideia à marca em 4 etapas | 18133284722488558 |
 | 2026-12-03 | — | dark | reel | manifesto | Vídeo institucional: marcas fortes não são lembradas por acaso | 18121095146047098 |
 | 2026-12-04 | Theo | light | compare | mito x verdade | Logo bom é o que agrada o dono? | 17997737580048771 |
+| 2026-12-05 | Lia | dark | cards | perguntas frequentes | Preciso chegar com uma ideia pronta? | 18134029043309214 |
