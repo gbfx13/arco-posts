@@ -1,0 +1,29 @@
+{
+ "theme": "light",
+ "layout": "list",
+ "pill": "Sinais",
+ "label": "Sinais de alerta",
+ "h1": "Sua empresa cresceu.\nE a sua marca",
+ "acc": "ficou para trás?",
+ "sub": "Quando o negócio evolui e a marca não, o cliente novo percebe primeiro.",
+ "items": [
+  {
+   "t": "Você evita mostrar o logo",
+   "d": "Na proposta ou na fachada, ele parece de outra fase da empresa."
+  },
+  {
+   "t": "Cada material tem uma cara",
+   "d": "Cardápio, Instagram e fachada parecem de empresas diferentes."
+  },
+  {
+   "t": "O serviço subiu, a imagem não",
+   "d": "Você entrega mais valor, mas a marca ainda parece de iniciante."
+  },
+  {
+   "t": "O cliente novo não te entende",
+   "d": "Só quem já te conhece sabe o que você faz e por que é diferente."
+  }
+ ],
+ "caption": "Sua empresa cresceu, mas a marca continua a mesma do primeiro dia?\n\nÉ comum: o negócio evolui, o atendimento melhora, o serviço fica mais completo, e a identidade fica parada no tempo. Quem já te conhece nem repara. O cliente novo, sim.\n\nAlguns sinais de que a marca ficou pequena para o negócio: você evita mostrar o logo, cada material tem uma cara, a imagem não acompanha o valor que você entrega e quem chega agora não entende o que te diferencia.\n\nReconheceu algum desses sinais no seu negócio?\n\n#branding #identidadevisual #posicionamento #empreendedorismo #designdemarca",
+ "alt": "Post claro da ARCO com o título \"Sua empresa cresceu. E a sua marca ficou para trás?\" e uma lista de quatro sinais: você evita mostrar o logo, cada material tem uma cara, o serviço subiu e a imagem não, e o cliente novo não te entende."
+}
