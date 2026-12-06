@@ -16,3 +16,4 @@
 | 2026-12-04 | Theo | light | compare | mito x verdade | Logo bom é o que agrada o dono? | 17997737580048771 |
 | 2026-12-05 | Lia | dark | cards | perguntas frequentes | Preciso chegar com uma ideia pronta? | 18134029043309214 |
 | 2026-12-05 | Theo | light | list | erros e sinais | Sua empresa cresceu. E a sua marca ficou para trás? | 18121645424046864 |
+| 2026-12-06 | Lia | dark | compare | conceito de branding | Por que algumas marcas podem cobrar mais? | 17959412253320091 |
