@@ -1,0 +1,25 @@
+{
+ "theme": "dark",
+ "layout": "compare",
+ "pill": "Conceito",
+ "label": "Percepção de valor",
+ "h1": "Por que algumas\nmarcas podem",
+ "acc": "cobrar mais?",
+ "sub": "Não é sorte. É como o cliente percebe o valor do que você entrega.",
+ "compare": {
+  "left": "Marca genérica",
+  "leftItems": [
+   "Parece igual às concorrentes",
+   "O cliente compara só o preço",
+   "Vende na base do desconto"
+  ],
+  "right": "Marca posicionada",
+  "rightItems": [
+   "Tem uma cara que é só sua",
+   "O cliente entende o que ganha",
+   "O preço passa a fazer sentido"
+  ]
+ },
+ "caption": "Duas empresas vendem quase a mesma coisa. Uma vive dando desconto. A outra cobra mais e continua sendo escolhida. O que muda?\n\nA diferença costuma estar na percepção de valor. Quando a marca parece igual às outras, o cliente só tem o preço para comparar. Quando ela tem uma cara própria e deixa claro o que entrega, ele passa a comparar outras coisas: confiança, cuidado, experiência.\n\nBranding é isso: organizar a forma como o seu negócio é percebido, para que o preço faça sentido antes mesmo da conversa.\n\nE a sua marca, hoje, faz o cliente comparar preço ou valor?\n\n#branding #posicionamento #identidadevisual #empreendedorismo #designdemarca",
+ "alt": "Post escuro da ARCO com o título \"Por que algumas marcas podem cobrar mais?\" e uma comparação em duas colunas. Marca genérica: parece igual às concorrentes, o cliente compara só o preço, vende na base do desconto. Marca posicionada: tem uma cara que é só sua, o cliente entende o que ganha, o preço passa a fazer sentido."
+}
