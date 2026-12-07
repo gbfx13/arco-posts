@@ -19,3 +19,4 @@
 | 2026-12-06 | Lia | dark | compare | conceito de branding | Por que algumas marcas podem cobrar mais? | 17959412253320091 |
 | 2026-12-06 | Theo | light | cards | mito x verdade | Mitos de branding que ainda travam negócios | 17997706026060389 |
 | 2026-12-07 | Lia | dark | list | perguntas frequentes | Como escolher as cores da sua marca? | 17914325562569424 |
+| 2026-12-07 | Theo | light | compare | erros e sinais | Seu cliente reconhece você em todo lugar? | 18123438802980255 |
