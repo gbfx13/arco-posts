@@ -1,0 +1,25 @@
+{
+ "theme": "light",
+ "layout": "compare",
+ "pill": "Erros comuns",
+ "label": "Consistência",
+ "h1": "Seu cliente\nreconhece você",
+ "acc": "em todo lugar?",
+ "sub": "Quando cada canal mostra uma marca diferente, o cliente não liga uma coisa à outra.",
+ "compare": {
+  "left": "Sinal de alerta",
+  "leftItems": [
+   "Cada post com uma fonte diferente",
+   "Logo esticado ou com outra cor",
+   "Fachada, site e Instagram não combinam"
+  ],
+  "right": "Marca consistente",
+  "rightItems": [
+   "Fontes definidas e sempre as mesmas",
+   "Logo aplicado sempre do mesmo jeito",
+   "Todo ponto de contato fala igual"
+  ]
+ },
+ "caption": "O cliente vê o seu Instagram, passa na frente da loja, recebe um orçamento no WhatsApp. Se em cada lugar a marca aparece de um jeito, ele não liga uma coisa à outra.\n\nFonte diferente em cada post, logo esticado ou com outra cor, fachada que não conversa com o site: são sinais de que a marca virou improviso.\n\nConsistência não é deixar tudo igual. É ter regras claras para que a marca seja reconhecida em qualquer lugar onde aparece.\n\nSua marca passa nesse teste? Salve este post e confira.\n\n#branding #identidadevisual #consistenciademarca #designdemarca #empreendedorismo",
+ "alt": "Post claro da ARCO com o título \"Seu cliente reconhece você em todo lugar?\" e uma comparação entre sinais de alerta e marca consistente: fontes, aplicação do logo e pontos de contato."
+}
