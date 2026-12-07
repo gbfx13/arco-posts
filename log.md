@@ -18,3 +18,4 @@
 | 2026-12-05 | Theo | light | list | erros e sinais | Sua empresa cresceu. E a sua marca ficou para trás? | 18121645424046864 |
 | 2026-12-06 | Lia | dark | compare | conceito de branding | Por que algumas marcas podem cobrar mais? | 17959412253320091 |
 | 2026-12-06 | Theo | light | cards | mito x verdade | Mitos de branding que ainda travam negócios | 17997706026060389 |
+| 2026-12-07 | Lia | dark | list | perguntas frequentes | Como escolher as cores da sua marca? | 17914325562569424 |
