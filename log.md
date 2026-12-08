@@ -20,3 +20,4 @@
 | 2026-12-06 | Theo | light | cards | mito x verdade | Mitos de branding que ainda travam negócios | 17997706026060389 |
 | 2026-12-07 | Lia | dark | list | perguntas frequentes | Como escolher as cores da sua marca? | 17914325562569424 |
 | 2026-12-07 | Theo | light | compare | erros e sinais | Seu cliente reconhece você em todo lugar? | 18123438802980255 |
+| 2026-12-08 | Lia | dark | cards | conceito de branding | Sua marca também tem um jeito de falar. | 18115183226220331 |
