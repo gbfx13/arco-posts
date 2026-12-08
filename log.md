@@ -21,3 +21,4 @@
 | 2026-12-07 | Lia | dark | list | perguntas frequentes | Como escolher as cores da sua marca? | 17914325562569424 |
 | 2026-12-07 | Theo | light | compare | erros e sinais | Seu cliente reconhece você em todo lugar? | 18123438802980255 |
 | 2026-12-08 | Lia | dark | cards | conceito de branding | Sua marca também tem um jeito de falar. | 18115183226220331 |
+| 2026-12-08 | Theo | light | list | mito x verdade | Mudar a marca vai espantar meus clientes? | 18098224892168914 |
